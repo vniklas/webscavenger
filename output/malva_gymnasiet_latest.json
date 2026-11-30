@@ -1,76 +1,68 @@
 {
-  "week": "Meny för vecka 48",
+  "week": "Meny för vecka 49",
   "days": [
     {
-      "day": "Måndag 23 nov",
+      "day": "Måndag 30 nov",
       "meals": [
         {
           "category": "Dagens gröna",
-          "dish": "Vegobollar/biffar med gräddsås och potatismos"
+          "dish": "Tunnbrödrulle med vegokorv, potatismos och gurkmajonnäs"
         },
         {
           "category": "Dagens rätt",
-          "dish": "Fiskköttbullar med gräddsås, lingon och potatismos"
-        }
-      ]
-    },
-    {
-      "day": "Tisdag 24 nov",
-      "meals": [
-        {
-          "category": "Dagens gröna",
-          "dish": "Pastagratäng med heta grönsaker"
-        },
-        {
-          "category": "Dagens rätt",
-          "dish": "Fiskgratäng med dragonsås och kokt potatis"
+          "dish": "Tunnbrödrulle med grillkorv, potatismos och gurkmajonnäs"
         },
         {
           "category": "Dagens alternativ",
-          "dish": "Kökets val"
+          "dish": "Tunnbrödrulle med kycklingkorv, potatismos och gurkmajonnäs"
         }
       ]
     },
     {
-      "day": "Onsdag 25 nov",
+      "day": "Tisdag 1 dec",
       "meals": [
         {
           "category": "Dagens gröna",
-          "dish": "Falafel med vitlökssås och ris"
-        },
-        {
-          "category": "Dagens rätt",
-          "dish": "Vårrullar med sötsur sås och ris"
-        }
-      ]
-    },
-    {
-      "day": "Torsdag 26 nov",
-      "meals": [
-        {
-          "category": "Dagens gröna",
-          "dish": "Blomkålssoppa med curry och mjukt bröd"
-        },
-        {
-          "category": "Dagens rätt",
-          "dish": "Pannkaka och hemkokt sylt"
-        },
-        {
-          "category": "Dagens alternativ",
           "dish": "Kökets gröna val"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Röd lasagne och keso"
         }
       ]
     },
     {
-      "day": "Fredag 27 nov",
+      "day": "Onsdag 2 dec",
       "meals": [
         {
           "category": "Dagens gröna",
-          "dish": "Spagetti och linsbolognese"
+          "dish": "Krämig vegogratäng med dragon och klyftpotatis"
         },
         {
           "category": "Dagens rätt",
-          "dish": "Spagetti och köttfärssås"
+          "dish": "Krämig kycklinggratäng med dragon och klyftpotatis"
+        }
+      ]
+    },
+    {
+      "day": "Torsdag 3 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Zucchiniplättar med morotstzatziki och dillrostad potatis"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Krispig fisk med dansk remouladsås och kokt potatis"
+        }
+      ]
+    },
+    {
+      "day": "Fredag 4 dec",
+      "meals": [
+        {
+          "category": "Dagens rätt",
+          "dish": "Tacobuffe vego"
         }
       ]
     }

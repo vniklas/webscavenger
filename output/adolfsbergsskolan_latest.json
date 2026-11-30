@@ -4,25 +4,34 @@
   "weeks": [
     [
       {
-        "day": "MONDAY 23 NOV",
+        "day": "MONDAY 30 NOV",
         "meals": {
-          "Lunch": "Kökets vegetariska buffé ",
-          "Vegetariskt": "Kökets vegetariska buffé ",
-          "Ej fläsk": "Kökets vegetariska buffé ",
-          "Veganskt": "Kökets vegetariska buffé "
+          "Lunch": "Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.",
+          "Vegetariskt": "Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.",
+          "Ej fläsk": "Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.",
+          "Veganskt": "Potatisbullar med lingonsylt "
         }
       },
       {
-        "day": "TUESDAY 24 NOV",
+        "day": "TUESDAY 01 DEC",
         "meals": {
-          "Lunch": "Kryddkorvspasta med riven ost",
-          "Vegetariskt": "Kockens veggierätt",
-          "Ej fläsk": "Kryddkorvspasta med riven ost",
-          "Veganskt": "Kockens veggierätt"
+          "Lunch": "Krispig fisk, kall sås med soltorkade tomater och fetaost, ugnsrostad kulpotatis och rotfrukter",
+          "Vegetariskt": "Hemlagade ärtfärsbiffar, kall sås med soltorkad tomat och fetaost , ugnsrostade kulpotatis och rotfrukter.",
+          "Ej fläsk": "Krispig fisk, kall sås med soltorkade tomater och fetaost, ugnsrostad kulpotatis och rotfrukter",
+          "Veganskt": "Hemlagade ärtfärsbiffar, kall sås med soltorkad tomat, ugnsrostade kulpotatis och rotfrukter. "
         }
       },
       {
-        "day": "WEDNESDAY 25 NOV",
+        "day": "WEDNESDAY 02 DEC",
+        "meals": {
+          "Lunch": "Köttfärssås med spagetti och vitlöksrostad majs",
+          "Vegetariskt": "Vegansk bolognese med spaghetti",
+          "Ej fläsk": "Vegansk bolognese med spaghetti",
+          "Veganskt": "Vegansk bolognese med spaghetti"
+        }
+      },
+      {
+        "day": "THURSDAY 03 DEC",
         "meals": {
           "Lunch": "Kökets val",
           "Vegetariskt": "Kökets val",
@@ -31,25 +40,16 @@
         }
       },
       {
-        "day": "THURSDAY 26 NOV",
+        "day": "FRIDAY 04 DEC",
         "meals": {
-          "Lunch": "Kyckling och rotfrukter i gul currysås med jasminris och broccoli",
-          "Vegetariskt": "Indisk currygryta med kokosmjölk och ris",
-          "Ej fläsk": "Kyckling och rotfrukter i gul currysås med jasminris och broccoli",
-          "Veganskt": "Indisk currygryta med kokosmjölk och ris"
-        }
-      },
-      {
-        "day": "FRIDAY 27 NOV",
-        "meals": {
-          "Lunch": "Pannbiff med tzatsiki, varma grönsaker och klyftpotatis",
-          "Vegetariskt": "Hemlagade vegetariska biffar med tzatsiki och klyftpotatis",
-          "Ej fläsk": "Pannbiff med tzatsiki, varma grönsaker och klyftpotatis",
-          "Veganskt": "Hemlagade vegetariska biffar med tzatsiki och klyftpotatis"
+          "Lunch": "Kycklingssoppa med rotfrukter, bröd och ost.",
+          "Vegetariskt": "Krämig rotfruktssoppa med bröd och ost",
+          "Ej fläsk": "Italiensk ost- och tomatsås med smak av basilika",
+          "Veganskt": "Kycklingssoppa med rotfrukter, bröd och ost."
         }
       }
     ]
   ],
-  "start_date": "2026-11-23",
-  "end_date": "2026-11-29"
+  "start_date": "2026-11-30",
+  "end_date": "2026-12-06"
 }

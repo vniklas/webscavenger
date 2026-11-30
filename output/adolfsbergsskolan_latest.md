@@ -5,31 +5,43 @@
 ---
 
 
-## MONDAY 23 NOV
+## MONDAY 30 NOV
 
-**Lunch:** Kökets vegetariska buffé 
+**Lunch:** Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.
 
-**Vegetariskt:** Kökets vegetariska buffé 
+**Vegetariskt:** Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.
 
-**Ej fläsk:** Kökets vegetariska buffé 
+**Ej fläsk:** Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.
 
-**Veganskt:** Kökets vegetariska buffé 
-
----
-
-## TUESDAY 24 NOV
-
-**Lunch:** Kryddkorvspasta med riven ost
-
-**Vegetariskt:** Kockens veggierätt
-
-**Ej fläsk:** Kryddkorvspasta med riven ost
-
-**Veganskt:** Kockens veggierätt
+**Veganskt:** Potatisbullar med lingonsylt 
 
 ---
 
-## WEDNESDAY 25 NOV
+## TUESDAY 01 DEC
+
+**Lunch:** Krispig fisk, kall sås med soltorkade tomater och fetaost, ugnsrostad kulpotatis och rotfrukter
+
+**Vegetariskt:** Hemlagade ärtfärsbiffar, kall sås med soltorkad tomat och fetaost , ugnsrostade kulpotatis och rotfrukter.
+
+**Ej fläsk:** Krispig fisk, kall sås med soltorkade tomater och fetaost, ugnsrostad kulpotatis och rotfrukter
+
+**Veganskt:** Hemlagade ärtfärsbiffar, kall sås med soltorkad tomat, ugnsrostade kulpotatis och rotfrukter. 
+
+---
+
+## WEDNESDAY 02 DEC
+
+**Lunch:** Köttfärssås med spagetti och vitlöksrostad majs
+
+**Vegetariskt:** Vegansk bolognese med spaghetti
+
+**Ej fläsk:** Vegansk bolognese med spaghetti
+
+**Veganskt:** Vegansk bolognese med spaghetti
+
+---
+
+## THURSDAY 03 DEC
 
 **Lunch:** Kökets val
 
@@ -41,26 +53,14 @@
 
 ---
 
-## THURSDAY 26 NOV
+## FRIDAY 04 DEC
 
-**Lunch:** Kyckling och rotfrukter i gul currysås med jasminris och broccoli
+**Lunch:** Kycklingssoppa med rotfrukter, bröd och ost.
 
-**Vegetariskt:** Indisk currygryta med kokosmjölk och ris
+**Vegetariskt:** Krämig rotfruktssoppa med bröd och ost
 
-**Ej fläsk:** Kyckling och rotfrukter i gul currysås med jasminris och broccoli
+**Ej fläsk:** Italiensk ost- och tomatsås med smak av basilika
 
-**Veganskt:** Indisk currygryta med kokosmjölk och ris
-
----
-
-## FRIDAY 27 NOV
-
-**Lunch:** Pannbiff med tzatsiki, varma grönsaker och klyftpotatis
-
-**Vegetariskt:** Hemlagade vegetariska biffar med tzatsiki och klyftpotatis
-
-**Ej fläsk:** Pannbiff med tzatsiki, varma grönsaker och klyftpotatis
-
-**Veganskt:** Hemlagade vegetariska biffar med tzatsiki och klyftpotatis
+**Veganskt:** Kycklingssoppa med rotfrukter, bröd och ost.
 
 ---
