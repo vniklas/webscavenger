@@ -1,25 +1,64 @@
 {
-  "week": "Meny för vecka 49",
+  "week": "Meny för vecka 50",
   "days": [
     {
-      "day": "Måndag 30 nov",
+      "day": "Måndag 7 dec",
       "meals": [
         {
           "category": "Dagens gröna",
-          "dish": "Tunnbrödrulle med vegokorv, potatismos och gurkmajonnäs"
+          "dish": "Potatisbullar med lingonsylt samt keso"
         },
         {
           "category": "Dagens rätt",
-          "dish": "Tunnbrödrulle med grillkorv, potatismos och gurkmajonnäs"
-        },
-        {
-          "category": "Dagens alternativ",
-          "dish": "Tunnbrödrulle med kycklingkorv, potatismos och gurkmajonnäs"
+          "dish": "Blodpudding och lingonsylt"
         }
       ]
     },
     {
-      "day": "Tisdag 1 dec",
+      "day": "Tisdag 8 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Pasta med krämig tomatsås"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Krämig kycklingpasta"
+        }
+      ]
+    },
+    {
+      "day": "Onsdag 9 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Broccoligratäng med kokt potatis"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Fiskgratäng med örter och kokt potatis"
+        }
+      ]
+    },
+    {
+      "day": "Torsdag 10 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Matvetebiffar, potatisgratäng och bearnaisesås samt chokladbollskaka"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Marinerad fläskkarré, potatisgratäng och bearnaisesås samt chokladbollskaka"
+        },
+        {
+          "category": "Dagens alternativ",
+          "dish": "Marinerad kycklinginnerfilé, potatisgratäng och bearnaisesås samt chokladbollskaka"
+        }
+      ]
+    },
+    {
+      "day": "Fredag 11 dec",
       "meals": [
         {
           "category": "Dagens gröna",
@@ -27,42 +66,7 @@
         },
         {
           "category": "Dagens rätt",
-          "dish": "Röd lasagne och keso"
-        }
-      ]
-    },
-    {
-      "day": "Onsdag 2 dec",
-      "meals": [
-        {
-          "category": "Dagens gröna",
-          "dish": "Krämig vegogratäng med dragon och klyftpotatis"
-        },
-        {
-          "category": "Dagens rätt",
-          "dish": "Krämig kycklinggratäng med dragon och klyftpotatis"
-        }
-      ]
-    },
-    {
-      "day": "Torsdag 3 dec",
-      "meals": [
-        {
-          "category": "Dagens gröna",
-          "dish": "Zucchiniplättar med morotstzatziki och dillrostad potatis"
-        },
-        {
-          "category": "Dagens rätt",
-          "dish": "Krispig fisk med dansk remouladsås och kokt potatis"
-        }
-      ]
-    },
-    {
-      "day": "Fredag 4 dec",
-      "meals": [
-        {
-          "category": "Dagens rätt",
-          "dish": "Tacobuffe vego"
+          "dish": "Risgrynsgröt med vörtbröd, ost/julskinka/kalkon och apelsin"
         }
       ]
     }

@@ -1,0 +1,74 @@
+{
+  "week": "Meny för vecka 50",
+  "days": [
+    {
+      "day": "Måndag 7 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Potatisbullar med lingonsylt samt keso"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Blodpudding och lingonsylt"
+        }
+      ]
+    },
+    {
+      "day": "Tisdag 8 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Pasta med krämig tomatsås"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Krämig kycklingpasta"
+        }
+      ]
+    },
+    {
+      "day": "Onsdag 9 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Broccoligratäng med kokt potatis"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Fiskgratäng med örter och kokt potatis"
+        }
+      ]
+    },
+    {
+      "day": "Torsdag 10 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Matvetebiffar, potatisgratäng och bearnaisesås samt chokladbollskaka"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Marinerad fläskkarré, potatisgratäng och bearnaisesås samt chokladbollskaka"
+        },
+        {
+          "category": "Dagens alternativ",
+          "dish": "Marinerad kycklinginnerfilé, potatisgratäng och bearnaisesås samt chokladbollskaka"
+        }
+      ]
+    },
+    {
+      "day": "Fredag 11 dec",
+      "meals": [
+        {
+          "category": "Dagens gröna",
+          "dish": "Kökets gröna val"
+        },
+        {
+          "category": "Dagens rätt",
+          "dish": "Risgrynsgröt med vörtbröd, ost/julskinka/kalkon och apelsin"
+        }
+      ]
+    }
+  ]
+}

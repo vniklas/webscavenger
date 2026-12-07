@@ -1,39 +1,40 @@
-# Malvas matsedel - Meny för vecka 49
+# Malvas matsedel - Meny för vecka 50
 
 ---
 
 
-## Måndag 30 nov
+## Måndag 7 dec
 
-- Dagens gröna: Tunnbrödrulle med vegokorv, potatismos och gurkmajonnäs
-- Dagens rätt: Tunnbrödrulle med grillkorv, potatismos och gurkmajonnäs
-- Dagens alternativ: Tunnbrödrulle med kycklingkorv, potatismos och gurkmajonnäs
+- Dagens gröna: Potatisbullar med lingonsylt samt keso
+- Dagens rätt: Blodpudding och lingonsylt
 
 ---
 
-## Tisdag 1 dec
+## Tisdag 8 dec
+
+- Dagens gröna: Pasta med krämig tomatsås
+- Dagens rätt: Krämig kycklingpasta
+
+---
+
+## Onsdag 9 dec
+
+- Dagens gröna: Broccoligratäng med kokt potatis
+- Dagens rätt: Fiskgratäng med örter och kokt potatis
+
+---
+
+## Torsdag 10 dec
+
+- Dagens gröna: Matvetebiffar, potatisgratäng och bearnaisesås samt chokladbollskaka
+- Dagens rätt: Marinerad fläskkarré, potatisgratäng och bearnaisesås samt chokladbollskaka
+- Dagens alternativ: Marinerad kycklinginnerfilé, potatisgratäng och bearnaisesås samt chokladbollskaka
+
+---
+
+## Fredag 11 dec
 
 - Dagens gröna: Kökets gröna val
-- Dagens rätt: Röd lasagne och keso
-
----
-
-## Onsdag 2 dec
-
-- Dagens gröna: Krämig vegogratäng med dragon och klyftpotatis
-- Dagens rätt: Krämig kycklinggratäng med dragon och klyftpotatis
-
----
-
-## Torsdag 3 dec
-
-- Dagens gröna: Zucchiniplättar med morotstzatziki och dillrostad potatis
-- Dagens rätt: Krispig fisk med dansk remouladsås och kokt potatis
-
----
-
-## Fredag 4 dec
-
-- Dagens rätt: Tacobuffe vego
+- Dagens rätt: Risgrynsgröt med vörtbröd, ost/julskinka/kalkon och apelsin
 
 ---

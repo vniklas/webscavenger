@@ -5,43 +5,7 @@
 ---
 
 
-## MONDAY 30 NOV
-
-**Lunch:** Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.
-
-**Vegetariskt:** Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.
-
-**Ej fläsk:** Potatisbullar med lingonsylt, örtkeso, picklade polkabetor och gul morot.
-
-**Veganskt:** Potatisbullar med lingonsylt 
-
----
-
-## TUESDAY 01 DEC
-
-**Lunch:** Krispig fisk, kall sås med soltorkade tomater och fetaost, ugnsrostad kulpotatis och rotfrukter
-
-**Vegetariskt:** Hemlagade ärtfärsbiffar, kall sås med soltorkad tomat och fetaost , ugnsrostade kulpotatis och rotfrukter.
-
-**Ej fläsk:** Krispig fisk, kall sås med soltorkade tomater och fetaost, ugnsrostad kulpotatis och rotfrukter
-
-**Veganskt:** Hemlagade ärtfärsbiffar, kall sås med soltorkad tomat, ugnsrostade kulpotatis och rotfrukter. 
-
----
-
-## WEDNESDAY 02 DEC
-
-**Lunch:** Köttfärssås med spagetti och vitlöksrostad majs
-
-**Vegetariskt:** Vegansk bolognese med spaghetti
-
-**Ej fläsk:** Vegansk bolognese med spaghetti
-
-**Veganskt:** Vegansk bolognese med spaghetti
-
----
-
-## THURSDAY 03 DEC
+## MONDAY 07 DEC
 
 **Lunch:** Kökets val
 
@@ -53,14 +17,50 @@
 
 ---
 
-## FRIDAY 04 DEC
+## TUESDAY 08 DEC
 
-**Lunch:** Kycklingssoppa med rotfrukter, bröd och ost.
+**Lunch:** Vegetarisk lasagne
 
-**Vegetariskt:** Krämig rotfruktssoppa med bröd och ost
+**Vegetariskt:** Vegetarisk lasagne
 
-**Ej fläsk:** Italiensk ost- och tomatsås med smak av basilika
+**Ej fläsk:** Vegetarisk lasagne
 
-**Veganskt:** Kycklingssoppa med rotfrukter, bröd och ost.
+**Veganskt:** Vegetarisk lasagne
+
+---
+
+## WEDNESDAY 09 DEC
+
+**Lunch:** Korvkiosk - Korv med bröd, hemlagat mos och tillbehör
+
+**Vegetariskt:** Dagens vegetariska
+
+**Ej fläsk:** Kökets val
+
+**Veganskt:** Dagens veganska
+
+---
+
+## THURSDAY 10 DEC
+
+**Lunch:** Kökets val
+
+**Vegetariskt:** Kökets val
+
+**Ej fläsk:** Kökets val
+
+**Veganskt:** Kökets val
+
+---
+
+## FRIDAY 11 DEC
+
+**Lunch:** Chicken nuggets med sötsur yoghurtsås, ris och rödkålssallad med rostade solrosfrön.
+
+**Vegetariskt:** I´m no chicken nugget!
+
+**Ej fläsk:** Chicken nuggets med sötsur yoghurtsås, ris och rödkålssallad med rostade solrosfrön.
+
+**Veganskt:** I´m no chicken nugget!
 
 ---

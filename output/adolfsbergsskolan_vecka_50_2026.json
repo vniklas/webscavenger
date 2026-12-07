@@ -1,0 +1,55 @@
+{
+  "school": "Adolfsbergsskolan (Knivsta Kommun)",
+  "message": "Varje dag serveras dagens lunch samt grönsaker, smör, bröd och mjölk/vatten. Smaklig Måltid önskar Adolfsbergsköket!",
+  "weeks": [
+    [
+      {
+        "day": "MONDAY 07 DEC",
+        "meals": {
+          "Lunch": "Kökets val",
+          "Vegetariskt": "Kökets val",
+          "Ej fläsk": "Kökets val",
+          "Veganskt": "Kökets val"
+        }
+      },
+      {
+        "day": "TUESDAY 08 DEC",
+        "meals": {
+          "Lunch": "Vegetarisk lasagne",
+          "Vegetariskt": "Vegetarisk lasagne",
+          "Ej fläsk": "Vegetarisk lasagne",
+          "Veganskt": "Vegetarisk lasagne"
+        }
+      },
+      {
+        "day": "WEDNESDAY 09 DEC",
+        "meals": {
+          "Lunch": "Korvkiosk - Korv med bröd, hemlagat mos och tillbehör",
+          "Vegetariskt": "Dagens vegetariska",
+          "Ej fläsk": "Kökets val",
+          "Veganskt": "Dagens veganska"
+        }
+      },
+      {
+        "day": "THURSDAY 10 DEC",
+        "meals": {
+          "Lunch": "Kökets val",
+          "Vegetariskt": "Kökets val",
+          "Ej fläsk": "Kökets val",
+          "Veganskt": "Kökets val"
+        }
+      },
+      {
+        "day": "FRIDAY 11 DEC",
+        "meals": {
+          "Lunch": "Chicken nuggets med sötsur yoghurtsås, ris och rödkålssallad med rostade solrosfrön.",
+          "Vegetariskt": "I´m no chicken nugget!",
+          "Ej fläsk": "Chicken nuggets med sötsur yoghurtsås, ris och rödkålssallad med rostade solrosfrön.",
+          "Veganskt": "I´m no chicken nugget!"
+        }
+      }
+    ]
+  ],
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-13"
+}
